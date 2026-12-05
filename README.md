@@ -1,23 +1,11 @@
 ## Featured Project
 
-### [NVIDIA AI Runtime Reliability Lab](https://github.com/stmontgo123/nvidia-ai-runtime-reliability-lab)
+### [P&C Claims Triage on Databricks](https://github.com/stmontgo123/databricks-pc-claims-triage)
 
-A hands-on enterprise AI inference reliability lab comparing **PyTorch, TensorFlow/Keras, and ONNX Runtime**, with a production path toward **NVIDIA NIM, Triton Inference Server, TensorRT, GPU telemetry, Kubernetes/Run:ai, and enterprise observability**.
+I built this Databricks SQL proof of concept to show how an insurer could validate incoming auto and homeowners claims and give adjusters a review queue. It uses six synthetic claims to show which records have data quality issues and why each valid claim was routed for review.
 
-**Focus areas:** NVIDIA AI infrastructure · AI inference · Runtime reliability · Benchmarking · SRE · Python · Infrastructure automation · Observability
+[SQL notebook](https://github.com/stmontgo123/databricks-pc-claims-triage/blob/main/pc_claims_triage.sql) · [Runbook](https://github.com/stmontgo123/databricks-pc-claims-triage/blob/main/PC_Claims_Triage_Runbook.md) · [Executive briefing PDF](https://github.com/stmontgo123/databricks-pc-claims-triage/blob/main/docs/PC_Claims_Triage_Executive_Briefing.pdf)
 
-The lab includes:
+## Other Projects
 
-- PyTorch, TensorFlow/Keras, and ONNX Runtime inference workflows
-- Repeatable latency and throughput benchmarking
-- Prediction consistency checks across runtimes
-- Simulated traffic-spike and degraded-node scenarios
-- Model-version and rollback simulation
-- Synthetic infrastructure-failure prediction data
-- Streamlit executive dashboard
-- Architecture, runbook, decision-defense, executive talk track, LinkedIn, and presentation documentation
-- A production architecture path toward NVIDIA NIM, Triton, TensorRT, GPU telemetry, Kubernetes/Run:ai, and Prometheus/Grafana
-
-> **Design principle:** The best AI model is not automatically the best production AI service. Runtime choice, portability, observability, recovery behavior, and infrastructure architecture determine whether inference can meet enterprise reliability objectives.
-
-**Repository:** [NVIDIA AI Runtime Reliability Lab](https://github.com/stmontgo123/nvidia-ai-runtime-reliability-lab)
+- [NVIDIA AI Runtime Reliability Lab](https://github.com/stmontgo123/nvidia-ai-runtime-reliability-lab) — A hands-on lab comparing PyTorch, TensorFlow/Keras, and ONNX Runtime for inference performance and reliability.
